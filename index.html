@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scarlet Royal Second Project</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+
+        <nav
+            class="navbar navbar-expand-lg navbar-dark pt-4 pb-4 custom-nav bg-transparent position-absolute top-0 start-0 w-100 border-0">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="assets/images/logo.png" alt="Brevart" height="50"> </a>
+                <div class="d-flex gap-2">
+                    <span class="lang-icon d-block d-lg-none"><svg xmlns="http://www.w3.org/2000/svg" width="36"
+                            height="36" viewBox="0 0 36 36" fill="none">
+                            <path
+                                d="M18 33C26.2843 33 33 26.2843 33 18C33 9.71573 26.2843 3 18 3C9.71573 3 3 9.71573 3 18C3 26.2843 9.71573 33 18 33Z"
+                                stroke="#C3C8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M3 18H33" stroke="#C3C8CA" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M18 3C21.7519 7.10753 23.8841 12.4381 24 18C23.8841 23.5619 21.7519 28.8925 18 33C14.2481 28.8925 12.1159 23.5619 12 18C12.1159 12.4381 14.2481 7.10753 18 3V3Z"
+                                stroke="#C3C8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg></span>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span><svg xmlns="http://www.w3.org/2000/svg" width="30" height="21" viewBox="0 0 30 21"
+                                fill="none">
+                                <path
+                                    d="M10.5 1.5C10.5 1.10218 10.658 0.720645 10.9393 0.43934C11.2206 0.158036 11.6022 0 12 0H28.5C28.8978 0 29.2794 0.158036 29.5607 0.43934C29.842 0.720645 30 1.10218 30 1.5C30 1.89783 29.842 2.27936 29.5607 2.56066C29.2794 2.84196 28.8978 3 28.5 3H12C11.6022 3 11.2206 2.84196 10.9393 2.56066C10.658 2.27936 10.5 1.89783 10.5 1.5ZM28.5 9H1.5C1.10218 9 0.720644 9.15804 0.43934 9.43934C0.158035 9.72065 0 10.1022 0 10.5C0 10.8978 0.158035 11.2794 0.43934 11.5607C0.720644 11.842 1.10218 12 1.5 12H28.5C28.8978 12 29.2794 11.842 29.5607 11.5607C29.842 11.2794 30 10.8978 30 10.5C30 10.1022 29.842 9.72065 29.5607 9.43934C29.2794 9.15804 28.8978 9 28.5 9ZM18 18H1.5C1.10218 18 0.720644 18.158 0.43934 18.4393C0.158035 18.7206 0 19.1022 0 19.5C0 19.8978 0.158035 20.2794 0.43934 20.5607C0.720644 20.842 1.10218 21 1.5 21H18C18.3978 21 18.7794 20.842 19.0607 20.5607C19.342 20.2794 19.5 19.8978 19.5 19.5C19.5 19.1022 19.342 18.7206 19.0607 18.4393C18.7794 18.158 18.3978 18 18 18Z"
+                                    fill="#D5E1E7" />
+                            </svg></span>
+                    </button>
+
+                </div>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-center flex-column flex-lg-row gap-4 gap-lg-3">
+                        <li class="nav-item"><a class="nav-link active fw-bold" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                    </ul>
+                    <div
+                        class="lang-switch d-lg-flex ms-4 d-none align-items-center justify-content-center rounded-pill gap-2 text-white position-relative">
+                        <span class="text-white fw-bold fs-6"><svg xmlns="http://www.w3.org/2000/svg" width="17"
+                                height="17" viewBox="0 0 17 17" fill="none">
+                                <g clip-path="url(#clip0_0_24)">
+                                    <path
+                                        d="M8.5 0C3.81331 0 0 3.81331 0 8.5C0 13.1867 3.81331 17 8.5 17C13.1867 17 17 13.1867 17 8.5C17 3.81331 13.1867 0 8.5 0ZM14.518 4.14694C13.6021 4.51031 12.6608 4.79825 11.6949 4.98737C11.2767 3.60933 10.6141 2.31769 9.73888 1.17406C11.6981 1.50556 13.396 2.601 14.518 4.14694ZM10.9055 10.8162C9.30895 10.5974 7.68999 10.5974 6.09344 10.8162C5.76602 9.29202 5.76529 7.71572 6.09131 6.19119C6.88394 6.29956 7.68506 6.375 8.5 6.375C9.31494 6.375 10.115 6.29956 10.9076 6.19119C11.2336 7.71572 11.2329 9.29202 10.9055 10.8162ZM10.6303 5.15206C9.21563 5.33481 7.78331 5.33481 6.36863 5.15206C6.80425 3.78569 7.51613 2.4905 8.5 1.343C9.48388 2.4905 10.1947 3.78569 10.6303 5.15206ZM7.259 1.17406C6.36437 2.34387 5.71413 3.63694 5.304 4.98737C4.33925 4.79825 3.39787 4.51031 2.482 4.14694C3.60294 2.601 5.30081 1.50556 7.259 1.17406ZM1.0625 8.5C1.0625 7.26113 1.37169 6.0945 1.90931 5.066C2.92506 5.48356 3.96738 5.81187 5.03944 6.02756C4.69819 7.66109 4.69856 9.34755 5.0405 10.9809C3.9695 11.1945 2.92294 11.5207 1.90931 11.9372C1.37169 10.9066 1.0625 9.73994 1.0625 8.5ZM2.482 12.8531C3.39787 12.4897 4.33925 12.2017 5.304 12.0126C5.72227 13.3907 6.38482 14.6823 7.26006 15.8259C5.30081 15.4944 3.60294 14.399 2.482 12.8531ZM6.36969 11.8479C7.78402 11.6652 9.21598 11.6652 10.6303 11.8479C10.1947 13.2143 9.48281 14.5095 8.5 15.657C7.51613 14.5095 6.80531 13.2143 6.36969 11.8479ZM9.73888 15.8259C10.6141 14.6823 11.2767 13.3907 11.6949 12.0126C12.6597 12.2017 13.6021 12.4908 14.518 12.8531C13.396 14.399 11.6981 15.4944 9.73888 15.8259ZM11.9584 10.9788C12.3006 9.34575 12.3016 7.65956 11.9595 6.0265C13.0316 5.81081 14.0749 5.48356 15.0907 5.06494C15.6283 6.0945 15.9375 7.26113 15.9375 8.5C15.9375 9.73994 15.6283 10.9066 15.0907 11.9351C14.0771 11.5196 13.0305 11.1934 11.9584 10.9788Z"
+                                        fill="white" />
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_0_24">
+                                        <rect width="17" height="17" fill="white" />
+                                    </clipPath>
+                                </defs>
+                            </svg></span>
+                        <span>AR</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+
+            <div class="hero-content">
+                <div class="container text-white">
+                    <div class="row align-items-start justify-content-between gy-3 gy-lg-0">
+                        <div class="col-lg-5">
+                            <h1 class="fw-bold main-title">
+                                <span>METAL,</span>
+                                <span>GLASS &</span>
+                                <span>CONTRACTING</span><br>
+                                <span>SOLUTION</span>
+                            </h1>
+                        </div>
+
+                        <div
+                            class="col-lg-5 d-flex flex-column align-items-start align-items-lg-start text-start title-right">
+
+                            <div class="mb-5 d-flex gap-5 m-0 flex-wrap number-section">
+                                <div class="p-0">
+                                    <h1 class="fw-bold m-0 p-0" style="line-height: 1;">1500+</h1>
+                                    <p class="text-light opacity-75 m-0">Lorem Ipsum</p>
+                                </div>
+                                <div class="p-0">
+                                    <h1 class="fw-bold m-0 p-0" style="line-height: 1;">120+</h1>
+                                    <p class="text-light opacity-75 m-0">Lorem Ipsum</p>
+                                </div>
+                            </div>
+
+                            <p class="mb-4 description-text m-0 p-0 me-4">
+                                Lorem Ipsum Dolor Sit Amet. Aut Sequi <br>
+                                Corrupti Non Ipsam
+                            </p>
+
+                            <div class="number-section2">
+                                <button
+                                    class="btn btn-light rounded-pill ps-1 pe-4 py-1 fw-bold d-flex align-items-center mt-3 cta-btn">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45"
+                                            viewBox="0 0 57 57" fill="none">
+                                            <rect width="56.6636" height="56.6636" rx="28.3318" fill="#0055BA" />
+                                            <path
+                                                d="M31.7523 28.3318L21.5943 18.1738C21.2488 17.8283 21.0818 17.4194 21.0933 16.9472C21.1048 16.475 21.2834 16.0662 21.6289 15.7207C21.9744 15.3751 22.3832 15.2024 22.8554 15.2024C23.3276 15.2024 23.7365 15.3751 24.082 15.7207L34.6891 26.3624C34.9656 26.6388 35.1729 26.9497 35.3111 27.2952C35.4493 27.6407 35.5184 27.9863 35.5184 28.3318C35.5184 28.6773 35.4493 29.0228 35.3111 29.3683C35.1729 29.7138 34.9656 30.0248 34.6891 30.3012L24.0474 40.9429C23.7019 41.2884 23.2988 41.4554 22.8382 41.4439C22.3775 41.4324 21.9744 41.2538 21.6289 40.9083C21.2834 40.5628 21.1106 40.154 21.1106 39.6818C21.1106 39.2096 21.2834 38.8007 21.6289 38.4552L31.7523 28.3318Z"
+                                                fill="white" />
+                                        </svg>
+                                    </span>
+                                    <span class="ms-3">LET'S JOIN WITH US</span>
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="row mt-5 pt-5 pb-5 gx-4  gy-4 gy-lg-0 justify-content-center lift-group">
+                        <div class="col-6 col-sm-6 col-lg-3 lift-none">
+                            <div class="image-pill rounded-pill"
+                                style="background-image: url('assets/images/img1.webp');"></div>
+                        </div>
+
+                        <div class="col-6 col-sm-6 col-lg-3 lift-always">
+                            <div
+                                class="image-pill-outline rounded-pill custom-border d-flex justify-content-center align-items-center flex-column bg-transparent overflow-hidden">
+                                <div class="inner-img-content top-img"
+                                    style="background-image: url('assets/images/img2.2.webp');"></div>
+
+                                <div class="inner-img-content bottom-img"
+                                    style="background-image: url('assets/images/img2.1.webp');"></div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-sm-6 col-lg-3  lift-desktop">
+                            <div class="image-pill rounded-pill"
+                                style="background-image: url('assets/images/img3.webp');"></div>
+                        </div>
+
+                        <div class="col-6 col-sm-6 col-lg-3 lift-mobile">
+                            <div
+                                class="stats-pill custom-border d-flex flex-column justify-content-center align-items-center rounded-pill">
+                                <div
+                                    class="circle-stat d-flex flex-column justify-content-center align-items-center mb-3 rounded-circle">
+                                    <h4 class="fw-bold fs-1 mb-0">99%</h4>
+                                    <small class="text-center">Lorem Ipsum</small>
+                                </div>
+                                <div
+                                    class="circle-stat  d-flex flex-column justify-content-center align-items-center rounded-circle">
+                                    <h4 class="fw-bold fs-1 mb-0">12+</h4>
+                                    <small class="text-center">Lorem Ipsum</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
